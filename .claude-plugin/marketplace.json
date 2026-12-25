@@ -88,6 +88,17 @@
       "keywords": ["normalize", "qmatic", "claude-md", "kanban", "tech-stack", "existing-project"]
     },
     {
+      "name": "qmatic_normalize_with_branching",
+      "source": "./plugins/qmatic_normalize_with_branching",
+      "description": "Normalize an existing Qmatic project and lock it to the branch+PR workflow — everything qmatic_normalize does, then everything branching does",
+      "version": "1.0.0",
+      "author": {
+        "name": "voidmaindev"
+      },
+      "category": "development",
+      "keywords": ["normalize", "qmatic", "branching", "claude-md", "kanban", "workflow", "existing-project"]
+    },
+    {
       "name": "install-status-bar",
       "source": "./plugins/install-status-bar",
       "description": "Install the voidmaindev Claude Code status line at the user level (applies to every session)",

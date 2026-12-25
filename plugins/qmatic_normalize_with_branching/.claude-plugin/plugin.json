@@ -1,0 +1,5 @@
+{
+  "name": "qmatic_normalize_with_branching",
+  "description": "Normalize an existing Qmatic project and lock it to the branch+PR workflow — everything qmatic_normalize does, then everything branching does",
+  "version": "1.0.0"
+}
