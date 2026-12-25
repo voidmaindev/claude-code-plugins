@@ -1,0 +1,5 @@
+{
+  "name": "qmatic_normalize",
+  "description": "Normalize an existing Qmatic project — everything normalize does, then also strip the opening tech-stack sections (Tech Stack, Go Preferences, React Preferences) from the new CLAUDE.md",
+  "version": "1.0.0"
+}

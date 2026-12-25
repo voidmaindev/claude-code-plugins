@@ -77,6 +77,17 @@
       "keywords": ["normalize", "claude-md", "kanban", "existing-project", "post-setup"]
     },
     {
+      "name": "qmatic_normalize",
+      "source": "./plugins/qmatic_normalize",
+      "description": "Normalize an existing Qmatic project — everything normalize does, then also strip the opening tech-stack sections (Tech Stack, Go Preferences, React Preferences) from the new CLAUDE.md",
+      "version": "1.0.0",
+      "author": {
+        "name": "voidmaindev"
+      },
+      "category": "development",
+      "keywords": ["normalize", "qmatic", "claude-md", "kanban", "tech-stack", "existing-project"]
+    },
+    {
       "name": "install-status-bar",
       "source": "./plugins/install-status-bar",
       "description": "Install the voidmaindev Claude Code status line at the user level (applies to every session)",
